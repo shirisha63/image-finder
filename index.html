@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Search Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📸 ImageFinder</div>
+            <a href="#" class="home-btn">Home</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Discover Beautiful Images</h1>
+        <p>Search millions of stunning photos from around the world.</p>
+        <form id="searchForm">
+            <div class="search-box">
+            <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search images... nature, flowers, mountains"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">🔍 Search</button>
+            </div>
+        </form>
+        <div class="suggestions">
+            <span>Popular:</span>
+            <button class="suggestion">Nature</button>
+            <button class="suggestion">Technology</button>
+            <button class="suggestion">Animals</button>
+            <button class="suggestion">Travel</button>
+        </div>
+    </section>
+    <main>
+        <div class="result-header">
+            <h2 id="resultTitle">Explore Images</h2>
+            <p id="resultCount"></p>
+        </div>
+        <div id="loading" class="loading">
+            Searching images...
+        </div>
+        <div id="errorMessage"></div>
+
+        <div id="imageGallery" class="gallery"></div>
+
+        <button id="loadMore" class="load-more">
+            Load More Images
+        </button>
+    </main>
+
+    <!-- Image Lightbox -->
+
+    <div id="lightbox" class="lightbox">
+
+        <button id="closeLightbox" class="close-btn">&times;</button>
+
+        <button id="prevImage" class="nav-btn prev">❮</button>
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImage" src="" alt="Selected image">
+
+            <div class="image-info">
+                <h3 id="imagePhotographer"></h3>
+                <a id="downloadLink" target="_blank" rel="noopener">
+                    View Original Image
+                </a>
+            </div>
+        </div>
+        <button id="nextImage" class="nav-btn next">❯</button>
+    </div>
+  <footer>
+    <p>© 2026 ImageFinder | Powered by Openverse</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
